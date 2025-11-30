@@ -1,3 +1,5 @@
-.env
-downloads/
 *.log
+.claude/settings.local.json
+.mcp.json
+downloads/
+run/
