@@ -17,6 +17,7 @@ GEM
     fileutils (1.8.0)
     json (2.15.0)
     language_server-protocol (3.17.0.5)
+    lefthook (2.0.4)
     lint_roller (1.1.0)
     parallel (1.27.0)
     parser (3.3.9.0)
@@ -59,6 +60,7 @@ DEPENDENCIES
   down
   ferrum
   fileutils
+  lefthook
   rubocop
 
 RUBY VERSION

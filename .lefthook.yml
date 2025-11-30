@@ -1,0 +1,9 @@
+output:
+  - summary
+  - failure
+
+pre-commit:
+  commands:
+    rubocop:
+      glob: '*.rb'
+      run: bundle exec rubocop {staged_files}
